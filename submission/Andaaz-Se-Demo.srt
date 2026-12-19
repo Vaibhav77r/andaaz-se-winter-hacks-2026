@@ -1,0 +1,73 @@
+1
+00:00:00,000 --> 00:00:07,920
+Every winter, Dadi makes carrot halwa. But when she says “just a little”, the
+real answer might be in her hand.
+
+2
+00:00:08,000 --> 00:00:17,220
+Andaaz Se lets a first-time cook record that moment, or upload a video. Here
+is our illustrated example, with a synthetic voice.
+
+3
+00:00:17,300 --> 00:00:24,020
+I choose Try sample. The app reads the audio and looks for the frames that go
+with each instruction.
+
+4
+00:00:24,100 --> 00:00:30,620
+Now I have six moments I can replay, with the original words next to a draft
+recipe.
+
+5
+00:00:30,700 --> 00:00:37,720
+Look at the carrots. The color deepens and the surface turns glossy. Check
+that they feel soft, too.
+
+6
+00:00:37,800 --> 00:00:44,320
+Only then do we pour in the milk. Half a liter was spoken, so the recipe
+keeps that amount.
+
+7
+00:00:44,400 --> 00:00:47,620
+Now listen to what the cook says about cardamom.
+
+8
+00:00:47,700 --> 00:00:53,920
+“Add sugar to taste, then just a little cardamom, like this.”
+
+9
+00:00:54,000 --> 00:01:02,520
+Her fingers suggest a pinch. We can check the nearby frames, but we cannot
+tell how many grams she used.
+
+10
+00:01:02,600 --> 00:01:08,420
+I can leave that amount open, and add a note about the gesture for the next
+person.
+
+11
+00:01:08,500 --> 00:01:15,920
+Cook Along keeps the milk cue in view. The cook can check off each step,
+replay it, or print the recipe.
+
+12
+00:01:16,000 --> 00:01:24,120
+Here is where Amazon Web Services fits. We use the open source Strands Agents
+Python SDK on this computer.
+
+13
+00:01:24,200 --> 00:01:34,020
+This run processed six spoken moments and ten frames. Strands joins the frame
+and ingredient results, then runs the final review.
+
+14
+00:01:34,100 --> 00:01:42,520
+Whisper handled speech, and CLIP suggested visual cues. The recording stayed
+local. No cloud credentials were needed.
+
+15
+00:01:42,600 --> 00:01:49,220
+Now the next person in the family can see exactly what Dadi meant, and make
+the dish next winter.
+

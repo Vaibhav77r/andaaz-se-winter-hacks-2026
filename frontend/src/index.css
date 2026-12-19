@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terracotta: #A65D3F;
+  --color-terracotta-dark: #8C4A30;
+  --color-sand: #D9B99B;
+  --color-cream: #FAF7F0;
+  --color-parchment: #F3ECE1;
+  --color-surface: #FFFFFF;
+  --color-espresso: #29231F;
+  --color-muted: #81766D;
+  --color-apricot: #E7C7A5;
+
+  --font-serif: "Fraunces Variable", Georgia, serif;
+  --font-sans: "DM Sans Variable", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF7F0;
+    color: #29231F;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+.editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(217, 185, 155, 0.55);
+  box-shadow: 0 10px 30px -12px rgba(41, 35, 31, 0.08);
+}
+
+.parchment-panel {
+  background-color: #F4EDE2;
+  border: 1px solid rgba(217, 185, 155, 0.65);
+}
+
+@keyframes floatGentle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6s ease-in-out infinite;
+}

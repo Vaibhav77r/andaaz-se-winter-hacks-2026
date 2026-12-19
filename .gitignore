@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local storage & temp processing artifacts
+backend/storage/
+backend/tmp/
+!backend/demo_fixtures/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Node / Frontend
+node_modules/
+frontend/build/
+.vite/
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Downloaded weights, local config, and generated output
+backend/models/
+*.tsbuildinfo
+*.db-*
+*.log
+.env.*
+!.env.example
+backend/.env.*
+!backend/.env.example
+*.pem
+*.key
+.cache/
+.ruff_cache/
+*.zip
+backend/*.sqlite*
+
+*.ppk
+*.pfx
+*.pem.*
+.aws/
+id_rsa*
+id_ed25519*

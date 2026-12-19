@@ -1,0 +1,42 @@
+{
+  "bytes": 1295087,
+  "sha256": "d4ea66721f06ef5e5034aa41af71a8f8bd2436053cd2acad7f9b5babaefc495d",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 8,
+      "text": "Every winter, we make carrot pudding. Wash and peel the carrots, then grate one big bowl of carrots.",
+      "label": 0
+    },
+    {
+      "start": 8,
+      "end": 14,
+      "text": "Warm a little clarified butter in a heavy pan, over low heat.",
+      "label": 1
+    },
+    {
+      "start": 14,
+      "end": 22,
+      "text": "Stir in the carrots. Wait until they look glossy, turn a deeper red, and feel soft.",
+      "label": 2
+    },
+    {
+      "start": 22,
+      "end": 30,
+      "text": "Now pour in half a liter of milk. Keep stirring until almost all the milk is gone.",
+      "label": 3
+    },
+    {
+      "start": 30,
+      "end": 36,
+      "text": "Add sugar to taste, then just a little cardamom, like this.",
+      "label": 4
+    },
+    {
+      "start": 36,
+      "end": 44,
+      "text": "Cook until the pudding holds together. Top with sliced almonds and pistachios, and serve warm.",
+      "label": 5
+    }
+  ]
+}

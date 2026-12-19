@@ -1,0 +1,791 @@
+@import "@fontsource-variable/dm-sans";
+@import "@fontsource-variable/fraunces";
+@import "@fontsource-variable/fraunces/wght-italic.css";
+@import "@fontsource-variable/noto-sans-devanagari";
+.kitchen {
+  --ink: #30251e;
+  --pine: #214f43;
+  --rust: #a53f1f;
+  --line: #e2d9cc;
+  --paper: #faf7ef;
+  --dim: #72675d;
+  min-height: 100vh;
+  background: var(--paper);
+  font:
+    16px/1.5 "DM Sans Variable",
+    "Noto Sans Devanagari Variable",
+    sans-serif;
+  color: var(--ink);
+}
+.kitchen .wrap {
+  max-width: 1250px;
+  width: 90%;
+  margin: auto;
+}
+.kitchen header {
+  border-bottom: 1px solid var(--line);
+}
+.kitchen
+  :is(
+    .bar,
+    nav,
+    .buttons,
+    .caption,
+    .playbar,
+    .sectionTop,
+    .tabs,
+    .options,
+    .flowTop,
+    .sources,
+    .line,
+    .two
+  ) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.kitchen .bar {
+  height: 76px;
+}
+.kitchen :is(.brand, h1, h2, blockquote) {
+  font-family:
+    "Fraunces Variable", "Noto Sans Devanagari Variable", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.042em;
+  line-height: 1.1;
+}
+.kitchen :is(a, button, .mode, .kicker, .privacy) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.kitchen .brand {
+  font-weight: 600;
+  font-size: 28px;
+  gap: 12px;
+}
+.kitchen .brand b {
+  background: var(--rust);
+  padding: 9px;
+  border-radius: 50%;
+  color: white;
+}
+.kitchen nav {
+  gap: 26px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.kitchen .mode {
+  font-size: 12px;
+  background: #e1ecdf;
+  color: var(--pine);
+  border-radius: 40px;
+  padding: 7px 13px;
+}
+.kitchen .mode i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #397358;
+}
+.kitchen .capture {
+  display: grid;
+  grid-template-columns: 0.97fr 1.03fr;
+  gap: 6%;
+  align-items: center;
+  min-height: calc(92vh - 76px);
+  padding: 42px 0;
+}
+.kitchen .kicker {
+  color: var(--rust);
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.145em;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.kitchen .kicker svg,
+.kitchen button svg,
+.kitchen .tools svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+.kitchen h1 {
+  font-size: clamp(40px, 5.8vw, 78px);
+  margin: 19px 0;
+  line-height: 1.04;
+}
+.kitchen em {
+  color: var(--rust);
+}
+.kitchen .lead {
+  font-size: 19px;
+  max-width: 485px;
+  color: #5c5148;
+  line-height: 1.6;
+}
+.kitchen .buttons {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.kitchen .intro > .buttons {
+  margin: 28px 0 12px;
+}
+.kitchen button,
+.kitchen .tools a {
+  cursor: pointer;
+  justify-content: center;
+  font-weight: 650;
+  font-size: 14px;
+  padding: 12px 18px;
+  border: 1px solid #d4c6b6;
+  border-radius: 12px;
+  background: #fffdf8;
+  transition: 0.15s;
+}
+.kitchen button:hover,
+.kitchen .tools a:hover {
+  border-color: var(--rust);
+  box-shadow: 0 3px 10px #68371312;
+}
+.kitchen button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+.kitchen button.solid {
+  background: var(--rust);
+  border-color: var(--rust);
+  color: #fff;
+}
+.kitchen button.dark {
+  background: var(--pine);
+  border-color: var(--pine);
+  color: #fff;
+}
+.kitchen :is(.dark, .solid):hover {
+  filter: brightness(1.12);
+}
+.kitchen small,
+.kitchen .quiet,
+.kitchen .privacy {
+  display: block;
+  color: var(--dim);
+  font-size: 13px;
+}
+.kitchen .privacy {
+  margin-top: 22px;
+  display: flex;
+}
+.kitchen .feature {
+  padding: 12px 12px 0;
+  background: #fffefa;
+  border-radius: 26px;
+  box-shadow: 0 18px 54px #58280011;
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.kitchen .window {
+  border-radius: 17px;
+  overflow: hidden;
+  background: #211a17;
+  position: relative;
+  aspect-ratio: 1.28;
+}
+.kitchen video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.kitchen video[poster*="gajar"] {
+  object-fit: cover;
+}
+.kitchen .tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  pointer-events: none;
+  background: #251307cf;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 570;
+}
+.kitchen .caption {
+  padding: 22px 12px;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}
+.kitchen h2 {
+  font-size: 29px;
+}
+.kitchen h2 + small {
+  margin-top: 6px;
+}
+.kitchen label {
+  font-size: 13px;
+  display: block;
+  font-weight: 650;
+  margin-top: 14px;
+  width: 100%;
+}
+.kitchen :is(input:not([type="checkbox"]), textarea, select) {
+  display: block;
+  width: 100%;
+  font:
+    400 15px/1.35 "DM Sans Variable",
+    "Noto Sans Devanagari Variable",
+    sans-serif;
+  color: var(--ink);
+  padding: 10px 12px;
+  border: 1px solid #d7ccbc;
+  border-radius: 9px;
+  margin-top: 5px;
+  background: #fffefa;
+}
+.kitchen :is(input, textarea, select, button):focus-visible {
+  outline: 2px solid var(--rust);
+  outline-offset: 2px;
+}
+.kitchen .fields .buttons,
+.kitchen .cookGrid .buttons {
+  margin-top: 20px;
+}
+.kitchen .notice,
+.kitchen .error,
+.kitchen .tip {
+  font-size: 14px;
+  background: #f9ecd3;
+  color: #824417;
+  padding: 10px 14px;
+  margin-top: 14px;
+  border-radius: 9px;
+}
+.kitchen .error {
+  background: #ffded9;
+  color: #8c2616;
+}
+.kitchen .wait {
+  max-width: 650px;
+  margin: 7vh auto;
+}
+.kitchen .wait h1,
+.kitchen .review h1 {
+  font-size: clamp(32px, 3.2vw, 52px);
+  margin: 7px 0 0;
+  overflow-wrap: anywhere;
+}
+.kitchen .wait h1 {
+  margin: 14px 0 22px;
+}
+.kitchen progress {
+  accent-color: var(--pine);
+  width: 100%;
+  height: 12px;
+  margin: 24px 0;
+}
+.kitchen .line {
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.kitchen .wait .buttons {
+  margin-top: 20px;
+}
+.kitchen .review {
+  padding: 26px 0 55px;
+}
+.kitchen .sectionTop,
+.kitchen .flowTop {
+  flex-wrap: wrap;
+}
+.kitchen .tabs {
+  justify-content: flex-start;
+  border-bottom: 1px solid var(--line);
+  margin: 14px 0 20px;
+  gap: 28px;
+}
+.kitchen .tabs button {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 13px 0;
+  color: var(--dim);
+  border-bottom: 3px solid transparent;
+  box-shadow: none;
+}
+.kitchen .tabs button[aria-pressed="true"] {
+  color: var(--rust);
+  border-color: var(--rust);
+}
+.kitchen .strip {
+  display: flex;
+  gap: 10px;
+  overflow: auto;
+  padding-bottom: 12px;
+  margin-bottom: 7px;
+}
+.kitchen .strip button,
+.kitchen .options button {
+  flex: 1;
+  min-width: 155px;
+  padding: 6px;
+  justify-content: flex-start;
+  text-align: left;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.kitchen .strip button[aria-pressed="true"],
+.kitchen .options button[aria-pressed="true"] {
+  border-color: var(--rust);
+  background: #fceadd;
+  box-shadow: inset 0 0 0 1px var(--rust);
+}
+.kitchen .strip img {
+  height: 48px;
+  width: 49px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+.kitchen .strip small {
+  font-size: 11px;
+  font-weight: 500;
+}
+.kitchen .split,
+.kitchen .cookGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+}
+.kitchen .split > * {
+  min-width: 0;
+}
+.kitchen .playback {
+  aspect-ratio: 1.6;
+}
+.kitchen .playbar {
+  margin-top: 12px;
+}
+.kitchen .playbar .buttons button {
+  padding: 12px;
+}
+.kitchen .notes {
+  border: 1px solid var(--line);
+  background: #fffdf8;
+  border-radius: 18px;
+  padding: 22px 26px;
+}
+.kitchen blockquote {
+  font-size: clamp(20px, 1.75vw, 27px);
+  line-height: 1.26;
+  letter-spacing: -0.023em;
+  margin-top: 6px;
+}
+.kitchen .rule {
+  border-top: 1px solid var(--line);
+  margin: 16px 0;
+}
+.kitchen .look {
+  font-weight: 630;
+  margin-top: 4px;
+}
+.kitchen .options {
+  justify-content: flex-start;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.kitchen .options button {
+  min-width: 0;
+  flex: 0 0 auto;
+  font-size: 12px;
+  padding: 4px 10px 4px 4px;
+}
+.kitchen .options img {
+  width: 44px;
+  height: 30px;
+  border-radius: 7px;
+  object-fit: cover;
+}
+.kitchen .cookGrid {
+  grid-template-columns: 2fr 3fr;
+  gap: 5%;
+  margin-top: 28px;
+}
+.kitchen .cookGrid h2,
+.kitchen .method,
+.kitchen .ingredient {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.kitchen .cookGrid h2 {
+  margin-bottom: 12px;
+}
+.kitchen h2 small {
+  font: 500 14px "DM Sans Variable";
+  letter-spacing: 0;
+}
+.kitchen .ingredient {
+  margin: 0;
+  font-size: 15px;
+  border-bottom: 1px solid var(--line);
+  padding: 8px 0;
+}
+.kitchen .ingredient input:not([type="checkbox"]) {
+  width: 44%;
+  margin: 0;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+.kitchen .ingredient small {
+  font-weight: 400;
+  font-size: 12px;
+}
+.kitchen .method {
+  padding: 14px 0;
+  align-items: flex-start;
+  border-bottom: 1px solid var(--line);
+}
+.kitchen .method div {
+  flex: 1;
+}
+.kitchen .method b {
+  font-weight: 550;
+}
+.kitchen .method .checked {
+  text-decoration: line-through;
+  color: var(--dim);
+}
+.kitchen .method small {
+  margin: 4px 0 0;
+}
+.kitchen .method button {
+  font-size: 12px;
+  padding: 7px 10px;
+}
+.kitchen input[type="checkbox"] {
+  accent-color: var(--pine);
+  width: 19px;
+  height: 19px;
+  margin-top: 3px;
+}
+.kitchen .tip {
+  background: #e2eddf;
+  color: var(--pine);
+  font-weight: 600;
+}
+.kitchen .more {
+  color: var(--rust);
+  font-size: 14px;
+  margin-top: 15px;
+}
+.kitchen .flow {
+  padding-top: 14px;
+}
+.kitchen .flow h2 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+.kitchen .flowTop p {
+  max-width: 640px;
+}
+.kitchen .run {
+  padding: 16px 24px;
+  background: #e3eddf;
+  border-radius: 14px;
+  color: var(--pine);
+}
+.kitchen .chain {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin: 28px 0 22px;
+}
+.kitchen .chain > div {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fffefa;
+  padding: 18px;
+}
+.kitchen .chain small {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.kitchen .chain svg {
+  color: var(--pine);
+  height: 18px;
+}
+.kitchen .chain h3 {
+  font-size: 20px;
+  margin: 18px 0 4px;
+  font-family: inherit;
+  font-weight: 650;
+}
+.kitchen .chain p {
+  font-size: 14px;
+  margin: 5px 0 16px;
+}
+.kitchen .sources {
+  background: var(--pine);
+  color: #cadbd4;
+  padding: 20px 30px;
+  border-radius: 16px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+.kitchen .sources span {
+  flex: 1;
+}
+.kitchen .sources b {
+  display: block;
+  color: white;
+  font-weight: 550;
+  font-size: 19px;
+}
+.kitchen .paper {
+  display: none;
+}
+@media (max-width: 950px) {
+  .kitchen .capture,
+  .kitchen .split,
+  .kitchen .cookGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .kitchen .wrap {
+    width: 92%;
+    max-width: 690px;
+  }
+  .kitchen .capture {
+    padding: 28px 0 50px;
+  }
+  .kitchen .lead {
+    font-size: 16px;
+    max-width: 100%;
+  }
+  .kitchen .feature {
+    grid-row: auto;
+  }
+  .kitchen .intro:has(form) h1,
+  .kitchen .intro:has(form) .lead {
+    display: none;
+  }
+  .kitchen .chain {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .kitchen .wide {
+    display: none;
+  }
+  .kitchen .sources {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .kitchen .window {
+    aspect-ratio: 1.5;
+  }
+  .kitchen .notes {
+    padding: 18px;
+  }
+}
+@media (max-width: 600px) {
+  .kitchen .bar {
+    height: 63px;
+  }
+  .kitchen .brand {
+    font-size: 21px;
+    gap: 6px;
+  }
+  .kitchen .brand b {
+    padding: 6px;
+  }
+  .kitchen .brand svg {
+    width: 18px;
+    height: 18px;
+  }
+  .kitchen header nav,
+  .kitchen .buttons,
+  .kitchen .two {
+    gap: 7px;
+  }
+  .kitchen nav a {
+    font-size: 0;
+    gap: 0;
+  }
+  .kitchen .mode {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+  .kitchen .tabs {
+    gap: 16px;
+    justify-content: space-between;
+  }
+  .kitchen .tabs svg {
+    display: none;
+  }
+  .kitchen .tabs button {
+    font-size: 13px;
+  }
+  .kitchen button,
+  .kitchen .tools a {
+    padding: 11px 13px;
+    font-size: 13px;
+  }
+  .kitchen .caption {
+    padding: 14px 4px;
+    gap: 8px;
+  }
+  .kitchen h2 {
+    font-size: 23px;
+  }
+  .kitchen h1 {
+    font-size: 46px;
+    margin: 12px 0;
+  }
+  .kitchen .lead {
+    font-size: 15px;
+  }
+  .kitchen .intro > .buttons {
+    margin: 18px 0 10px;
+  }
+  .kitchen .privacy {
+    font-size: 12px;
+    margin: 12px 0 0;
+  }
+  .kitchen .feature {
+    padding: 8px 8px 0;
+  }
+  .kitchen .caption small {
+    font-size: 11px;
+  }
+  .kitchen .kicker {
+    font-size: 10px;
+  }
+  .kitchen .options button {
+    font-size: 10px;
+    padding-right: 5px;
+  }
+  .kitchen .chain > div {
+    padding: 11px;
+  }
+  .kitchen .chain h3 {
+    font-size: 17px;
+  }
+}
+@media print {
+  .kitchen {
+    background: #fff;
+    font-size: 11pt;
+  }
+  .kitchen header,
+  .kitchen .tabs,
+  .kitchen .tools,
+  .kitchen .method button,
+  .kitchen input,
+  .kitchen .cookGrid h2 small {
+    display: none !important;
+  }
+  .kitchen .paper {
+    display: block;
+  }
+  .kitchen .cookGrid {
+    display: block;
+  }
+  .kitchen .method,
+  .kitchen .ingredient {
+    break-inside: avoid;
+    padding: 5px 0;
+  }
+  .kitchen h2 {
+    margin-top: 16px;
+  }
+  .kitchen .wrap {
+    width: 100%;
+    max-width: none;
+  }
+}
+.kitchen .strip button {
+  min-width: 180px;
+}
+.kitchen .strip b {
+  display: block;
+  max-width: 109px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (min-width: 951px) and (max-height: 900px) {
+  .kitchen .bar {
+    height: 64px;
+  }
+  .kitchen .review {
+    padding: 15px 0 20px;
+  }
+  .kitchen .tabs {
+    margin: 6px 0 12px;
+  }
+  .kitchen .strip {
+    padding-bottom: 6px;
+    margin-bottom: 7px;
+  }
+  .kitchen .notes {
+    padding: 15px 22px;
+  }
+  .kitchen .notes label,
+  .kitchen .notes .notice,
+  .kitchen .options {
+    margin-top: 8px;
+  }
+  .kitchen .rule {
+    margin: 10px 0;
+  }
+  .kitchen .method {
+    padding: 10px 0;
+  }
+  .kitchen .ingredient {
+    padding: 6px 0;
+  }
+  .kitchen .cookGrid {
+    margin-top: 14px;
+  }
+  .kitchen .playback {
+    max-height: 43vh;
+  }
+  .kitchen .review h1 {
+    font-size: 38px;
+  }
+}
+@media print {
+  .kitchen .cookGrid h2 {
+    font-size: 17pt;
+  }
+  .kitchen .method small,
+  .kitchen .ingredient small,
+  .kitchen .cookGrid .quiet {
+    font-size: 9pt;
+  }
+  .kitchen .method,
+  .kitchen .ingredient {
+    padding: 4px 0;
+  }
+  .kitchen .review {
+    padding: 5px 0;
+  }
+  .kitchen .review h1 {
+    font-size: 24pt;
+  }
+  .kitchen .cookGrid {
+    margin-top: 12px;
+  }
+  .kitchen .tip {
+    padding: 6px 0;
+  }
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+}

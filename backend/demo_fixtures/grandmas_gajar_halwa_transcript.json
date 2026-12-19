@@ -1,0 +1,71 @@
+{
+  "hindi": {
+    "transcript": "बेटा आज हम दादी का गाजर का हलवा बना रहे हैं। सबसे पहले ताज़े लाल गाजर धोकर छील लीजिए और कद्दूकस कर लीजिए, एक बड़ा कटोरा भर के। भारी कड़ाही में थोड़ा शुद्ध घी गरम कीजिए, दो-तीन चम्मच अंदाज़ से। घी हल्का गरम हो जाए तो कद्दूकस किए गाजर डालिए और धीमी आंच पर भूनिए जब तक रंग थोड़ा गहरा न हो जाए और कच्ची खुशबू चली न जाए। जब गाजर नरम होने लगें, तब आधा लीटर फुल क्रीम दूध डालिए। अब आंच धीमी रखिए और दूध गाढ़ा होने तक चलाते रहिए। जब दूध लगभग सूख जाए, तब स्वादानुसार चीनी डालिए—पहले चीनी मत डालना वरना गाजर नरम नहीं होंगे। आखिर में कुटी हुई हरी इलायची और बादाम-पिस्ता डालकर गरमा-गरम परोसिए।",
+    "segments": [
+      {
+        "start_time": "0.0s",
+        "end_time": "10.5s",
+        "text": "बेटा आज हम दादी का गाजर का हलवा बना रहे हैं। सबसे पहले ताज़े लाल गाजर धोकर छील लीजिए और कद्दूकस कर लीजिए, एक बड़ा कटोरा भर के।",
+        "confidence": 0.96
+      },
+      {
+        "start_time": "10.6s",
+        "end_time": "22.0s",
+        "text": "भारी कड़ाही में थोड़ा शुद्ध घी गरम कीजिए, दो-तीन चम्मच अंदाज़ से। घी हल्का गरम हो जाए तो कद्दूकस किए गाजर डालिए और धीमी आंच पर भूनिए जब तक रंग थोड़ा गहरा न हो जाए।",
+        "confidence": 0.94
+      },
+      {
+        "start_time": "22.1s",
+        "end_time": "34.8s",
+        "text": "जब गाजर नरम होने लगें, तब आधा लीटर फुल क्रीम दूध डालिए। अब आंच धीमी रखिए और दूध गाढ़ा होने तक चलाते रहिए।",
+        "confidence": 0.95
+      },
+      {
+        "start_time": "34.9s",
+        "end_time": "48.2s",
+        "text": "जब दूध लगभग सूख जाए, तब स्वादानुसार चीनी डालिए—पहले चीनी मत डालना वरना गाजर नरम नहीं होंगे। आखिर में कुटी हुई हरी इलायची और बादाम-पिस्ता डालकर गरमा-गरम परोसिए।",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "marathi": {
+    "transcript": "आज आपण आजीचा पारंपरिक गाजराचा हलवा बनवतोय. ताजी लाल गाजरं धुऊन किसून घ्या. जड कढईत थोडं साजूक तूप गरम करा, किसलेलं गाजर घालून रंग बदलेपर्यंत मंद आचेवर परता. गाजरं मऊ झाल्यावर अर्धा लिटर घट्ट दूध घाला आणि आटेपर्यंत शिजवा. शेवटी चवीनुसार साखर, वेलची पूड आणि सुकामेवा घाला.",
+    "segments": [
+      {
+        "start_time": "0.0s",
+        "end_time": "15.0s",
+        "text": "आज आपण आजीचा पारंपरिक गाजराचा हलवा बनवतोय. ताजी लाल गाजरं धुऊन किसून घ्या.",
+        "confidence": 0.94
+      },
+      {
+        "start_time": "15.1s",
+        "end_time": "36.0s",
+        "text": "जड कढईत थोडं साजूक तूप गरम करा, गाजरं मऊ झाल्यावर अर्धा लिटर दूध घाला आणि शेवटी चवीनुसार साखर व वेलची पूड घाला.",
+        "confidence": 0.93
+      }
+    ]
+  },
+  "english": {
+    "transcript": "Today we are making Grandma's winter Gajar Ka Halwa. Wash, peel, and grate a big bowlful of fresh red carrots. Warm two to three spoonfuls of pure ghee in a heavy kadhai, then saute the grated carrots until the color deepens slightly. Once the carrots turn soft, pour in half a litre of full-cream milk and simmer slowly until thick. Add sugar to taste only after the milk reduces, then finish with crushed green cardamom and slivered nuts.",
+    "segments": [
+      {
+        "start_time": "0.0s",
+        "end_time": "14.0s",
+        "text": "Today we are making Grandma's winter Gajar Ka Halwa. Wash, peel, and grate a big bowlful of fresh red carrots.",
+        "confidence": 0.97
+      },
+      {
+        "start_time": "14.1s",
+        "end_time": "34.5s",
+        "text": "Warm two to three spoonfuls of pure ghee in a heavy kadhai, then pour in half a litre of full-cream milk and simmer slowly until thick.",
+        "confidence": 0.96
+      },
+      {
+        "start_time": "34.6s",
+        "end_time": "47.0s",
+        "text": "Add sugar to taste only after the milk reduces, then finish with crushed green cardamom and slivered nuts.",
+        "confidence": 0.96
+      }
+    ]
+  }
+}
