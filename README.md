@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Andaaz Se | Winter Hacks 2026
 
 How much is “thoda sa”? A first-time cook can replay Dadi’s pinch of cardamom, check how the carrots should look before adding milk and save a family recipe for next winter.
@@ -39,3 +40,7 @@ npm run build
 ```
 
 The EC2 version passed 43 backend tests and 9 frontend tests in a local Linux environment. Real recordings still require review. Source and media acknowledgements are in [credits](CREDITS.md).
+=======
+# andaaz-se-winter-hacks-2026
+Andaaz Se – An innovative project built for Winter Hacks 2026. 
+>>>>>>> e482249763a4dfcf77d739a8dabd4e9ee7d4c450
